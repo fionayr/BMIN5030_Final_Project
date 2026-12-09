@@ -22,12 +22,10 @@ This project uses the publicly available **NIMH Healthy Research Volunteer Datas
 
 Four phenotype tables were used:
 
-- **PHQ-9:** Depressive symptom severity
-- **GAD-7:** Anxiety symptom severity
-- **NIH Toolbox:** Picture Sequence Memory and Flanker Inhibitory Control and Attention scores
-- **Demographics:** Age and sex
-
-The data files used in this project are included in the repository's `data/` folder.
+- **PHQ-9 (`phq9.tsv`):** Depressive symptom severity
+- **GAD-7 (`gad7.tsv`):** Anxiety symptom severity
+- **NIH Toolbox (`nih_toolbox.tsv`):** Picture Sequence Memory and Flanker Inhibitory Control and Attention scores
+- **Demographics (`demographics.tsv`):** Age and sex
 
 ## Methods and Analysis
 
